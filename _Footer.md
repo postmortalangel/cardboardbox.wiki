@@ -1,1 +1,1 @@
-Repository by [rhearmas](https://github.com/rhearmas)
+Cardboard Box • [Installation](https://github.com/rhearmas/cardboardbox/wiki/Installation) • [Credits](https://github.com/rhearmas/cardboardbox/wiki/Credits)
